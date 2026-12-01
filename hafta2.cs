@@ -51,8 +51,8 @@ interface IAyarlanabilir
 
 class Lamba : Cihaz, IAyarlanabilir
 {
-    public int parlaklik = 50;
-    public Lamba(string Kimlik, string Ad) : base(Kimlik, Ad) {    }
+    public int parlaklik {get; set;} ;
+    public Lamba(string Kimlik, string Ad) : base(Kimlik, Ad) { parlaklik = 50;  }
     public void Ayarla(int value)
     {
         if (value < 1 || value > 100)
@@ -78,8 +78,8 @@ class Lamba : Cihaz, IAyarlanabilir
 
 class Klima : Cihaz, IAyarlanabilir
 {
-    public double hedefSicaklik = 24;
-    public Klima(string Kimlik, string Ad) : base(Kimlik, Ad) {    }
+    public double hedefSicaklik {get; set; };
+    public Klima(string Kimlik, string Ad) : base(Kimlik, Ad) { hedefSicaklik = 24 }
     public void Ayarla(int value)
     {
         if (value < 16 || value > 30)
